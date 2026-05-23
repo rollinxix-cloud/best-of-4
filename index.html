@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eFootball Tournament | BEST OF 4</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;800&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-container">
+            <div class="badge">eFootball Tournament Announcement</div>
+            <h1 class="glitch-text">BEST OF 4</h1>
+            <p class="subtitle">Max 4 Players Allowed • Pure Skill • Massive Return</p>
+            
+            <div class="hero-cta">
+                <a href="#register" class="btn btn-primary">Take The Risk</a>
+                <a href="https://facebook.com/groups/PESMATCHES" target="_blank" class="btn btn-secondary">
+                    <i class="fab fa-facebook"></i> Join Community
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Metrics / Stake Highlights -->
+    <section class="stake-section">
+        <div class="container grid-3">
+            <div class="card stake-card">
+                <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                <h3>4X Payout</h3>
+                <p>Turn your entry into massive rewards in just 2 games.</p>
+            </div>
+            <div class="card stake-card highlighted">
+                <div class="price-tag">Prize Pool</div>
+                <h2>Rs 800</h2>
+                <p class="fee">Entry Fee: Rs 200</p>
+            </div>
+            <div class="card stake-card">
+                <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                <h3>100% Fair Play</h3>
+                <p>Standard cards only. Strict head-to-head rules.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournament Guidelines -->
+    <section class="guidelines-section" id="rules">
+        <div class="container">
+            <h2 class="section-title">Format & Guidelines</h2>
+            <div class="grid-2">
+                <div class="guideline-item">
+                    <i class="fas fa-id-card menu-icon"></i>
+                    <div>
+                        <h3>Standard Cards Only</h3>
+                        <p>No epic, big-time, or boosted card configurations. Everyone competes on equal footing.</p>
+                    </div>
+                </div>
+                <div class="guideline-item">
+                    <i class="fas fa-handshake menu-icon"></i>
+                    <div>
+                        <h3>Fair Head-To-Head</h3>
+                        <p>Strict 1v1 competition format with standard match setups and no custom tampering.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration-section" id="register">
+        <div class="container max-600">
+            <div class="form-wrapper">
+                <h2 class="section-title">Secure Your Slot</h2>
+                <p class="form-intro">Do you love playing eFootball? Time to earn while enjoying the game. Fill out the details below to register.</p>
+                
+                <form id="tournamentForm">
+                    <div class="input-group">
+                        <label for="username">eFootball In-Game Name (IGN)</label>
+                        <input type="text" id="username" required placeholder="e.g., NexusPlayer_99">
+                    </div>
+                    <div class="input-group">
+                        <label for="discord">Contact / Game ID</label>
+                        <input type="text" id="discord" required placeholder="e.g., WhatsApp number or Discord ID">
+                    </div>
+                    <button type="submit" class="btn btn-submit">Submit Registration</button>
+                </form>
+                <div id="formFeedback" class="hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 EDN eSports. All Rights Reserved.</p>
+            <a href="https://facebook.com/groups/PESMATCHES" target="_blank" class="footer-link">
+                <i class="fab fa-facebook"></i> facebook.com/groups/PESMATCHES
+            </a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
